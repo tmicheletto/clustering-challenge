@@ -1,0 +1,27 @@
+[project]
+name = "culture-amp-exercise"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "hdbscan>=0.8.41",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+    "openai>=2.24.0",
+    "pandas>=3.0.1",
+    "plotly>=6.6.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "tiktoken>=0.12.0",
+    "umap-learn>=0.5.11",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
